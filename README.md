@@ -47,6 +47,7 @@
 
 - [Awesome Unity GitHub](https://github.com/RyanNielson/awesome-unity) - A curated list of Unity resources, tools, and tutorials.
 - [Quest Docs](https://developer.oculus.com/resources/) - Official Oculus Quest documentation and resources for developers.
+- [visionOS.fan](https://visionos.fan/) - Weekly Apple Vision Pro & visionOS newsletter covering updates, apps, open-source tools, and community submissions.
 
 ## Tools
 
